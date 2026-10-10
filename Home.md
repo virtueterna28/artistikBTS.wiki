@@ -1,0 +1,43 @@
+Buatkan sebuah website BTS dan Artistik modern, elegan, dan informatif untuk " Team BTS dan Artistik ", sebuah himpunan kreativitas angkatan Veterna di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
+
+https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
+
+logo Veterna : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true
+
+Tampilkan bagian-bagian berikut di halaman utama:
+
+1. Tentang BTS Dan Team Artistik
+ Team Artistik Angkatan Veterna adalah wadah kolaborasi, imajinasi, dan panggung eksekusi seni bagi para santri Veterna yang siap mengukir kenangan manis di penghujung masa santri. Didorong oleh semangat persaudaraan (ukhuwah) dan nilai-nilai keislaman, tim ini berdedikasi menciptakan visual karya yang megah, panggung yang spektakuler, serta estetika visual yang membanggakan nama angkatan dan pesantren.
+
+BTS (Behind The Scene) bukan sekadar rekaman di balik layar, melainkan saksi bisu dari setiap tetes keringat, tawa, perjuangan, dan kerja keras yang tidak terlihat di atas panggung utama. Melalui BTS, setiap proses kreatif terdokumentasikan secara otentik—menghubungkan setiap pasang mata pada nilai perjuangan di balik sebuah karya luar biasa.
+
+ tambahkan gambar di sebelah kanan : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/IMG-20250830-WA0047-scaled.jpeg?raw=true
+
+2. Struktur Keanggotaan Team Artistik 
+
+Ketua Artistik: Muhammad Dzaki Nafil
+Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05345.jpg?raw=true
+Nama Instagram : @zacknaf_
+Link Instagram : https://www.instagram.com/zacknaf_/
+
+3. Struktur Keanggotaan Team Artistik 
+
+Ketua BTS : Arsyad Fajri Risam R.
+Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
+Nama Instagram : @arsyadd.f
+Link Instagram : https://www.instagram.com/arsyadd.f/
+
+4. Tambahkan media sosial seperti 
+ Instagram
+ Link: https://www.instagram.com/veterna28/ 
+Tiktok : 
+Link : https://www.tiktok.com/@smaarrohmahputra
+ Youtube : 
+Link : https://www.youtube.com/@smaartramalang
+
+Ubahlah logo media sosial pada bagian media sosial 
+Instagram : https://i.ibb.co.com/SXfnj442/ig.png 
+Tiktok : https://i.ibb.co.com/rRsMT240/tiktok.png
+ Youtube : https://i.ibb.co.com/tMrZjRZx/yt.png
+
+Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas kopastra (merah #940000) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
