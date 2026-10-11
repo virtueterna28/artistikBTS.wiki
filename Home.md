@@ -20,6 +20,25 @@ Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05
 Nama Instagram : @zacknaf_
 Link Instagram : https://www.instagram.com/zacknaf_/
 
+Divisi Mesia: Ilham Bintang Yuar
+ Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9243.jpg?raw=true 
+Nama Instagram : @bintangyuarrrr
+ Link Instagram :https://www.instagram.com/bintangyuarrrr/
+
+Divisi Media: Nur Habibie Yusuf Ibrahim Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9282.jpg?raw=true
+ Nama Instagram : @habibieeibrahim 
+Link Instagram : https://www.instagram.com/habibieeibrahim/
+
+Divisi Media: Haikal Ilham Akbar
+ Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9266.jpg?raw=true
+ Nama Instagram : @aspiring.physiotherapist 
+Link Instagram : https://www.instagram.com/aspiring.physiotherapist/
+
+Divisi Media: Muhammad Fathur Rabbani
+ Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9266.jpg?raw=true
+ Nama Instagram : @pathurrabz
+Link Instagram : https://www.instagram.com/pathurrabz/
+
 3. Struktur Keanggotaan Team Artistik 
 
 Ketua BTS : Arsyad Fajri Risam R.
