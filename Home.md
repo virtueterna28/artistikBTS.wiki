@@ -25,7 +25,8 @@ Divisi Mesia: Ilham Bintang Yuar
 Nama Instagram : @bintangyuarrrr
  Link Instagram :https://www.instagram.com/bintangyuarrrr/
 
-Divisi Media: Nur Habibie Yusuf Ibrahim Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9282.jpg?raw=true
+Divisi Media: Nur Habibie Yusuf Ibrahim 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9282.jpg?raw=true
  Nama Instagram : @habibieeibrahim 
 Link Instagram : https://www.instagram.com/habibieeibrahim/
 
@@ -35,9 +36,10 @@ Divisi Media: Haikal Ilham Akbar
 Link Instagram : https://www.instagram.com/aspiring.physiotherapist/
 
 Divisi Media: Muhammad Fathur Rabbani
- Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9266.jpg?raw=true
+ Foto : https://github.com/virtueterna28/anggota/blob/main/foto%20sem/IMG-20251011-WA0230%20-%20pathurr.jpg?raw=true
  Nama Instagram : @pathurrabz
 Link Instagram : https://www.instagram.com/pathurrabz/
+
 
 3. Struktur Keanggotaan Team Artistik 
 
