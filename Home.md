@@ -20,7 +20,22 @@ Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05
 Nama Instagram : @zacknaf_
 Link Instagram : https://www.instagram.com/zacknaf_/
 
-Divisi Mesia: Ilham Bintang Yuar
+Koordinator Website Veterna: Abhipraya Damas Okta Ardana 
+Foto : https://github.com/virtueterna28/DKM/blob/main/foto/abhipraya%20damas.jpg?raw=true 
+Nama Instagram : @rayfin_cruise 
+Link Instagram : https://www.instagram.com/rayfin_cruise/
+
+Divisi Teknologi : Fahri Husaini Wahyudi
+Foto : 
+Nama Instagram : @fahrinothere
+Link Instagram : https://www.instagram.com/fahrinothere/
+
+Divisi Teknologi : Rayandi Airawan S.
+Foto : 
+Nama Instagram : @r.ayand/
+Link Instagram : https://www.instagram.com/r.ayand/
+
+Divisi Media: Ilham Bintang Yuar
  Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9243.jpg?raw=true 
 Nama Instagram : @bintangyuarrrr
  Link Instagram :https://www.instagram.com/bintangyuarrrr/
@@ -40,6 +55,25 @@ Divisi Media: Muhammad Fathur Rabbani
  Nama Instagram : @pathurrabz
 Link Instagram : https://www.instagram.com/pathurrabz/
 
+Divisi Kriya : Hafizh Nur Raihan
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9259.jpg?raw=true
+Nama Instagram : @nurraihan12
+Link Instagram : https://www.instagram.com/_nurraihan12/
+
+Divisi Kriya : Hanif Ibni Nizam
+Foto : 
+Nama Instagram : @ibn_hnzm
+Link Instagram : https://www.instagram.com/ibn_hnzm/
+
+Divisi Kriya : Abiyyu Dhafran Ansori
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9261.jpg?raw=true
+Nama Instagram : @biyu.dhfrn
+Link Instagram : https://www.instagram.com/biyu.dhfrn/
+
+Divisi Kriya : Almer Mahdy Irhab Fayyadh
+Foto : 
+Nama Instagram : @almerm.i.f
+Link Instagram : https://www.instagram.com/almerm.i.f/
 
 3. Struktur Keanggotaan Team Artistik 
 
