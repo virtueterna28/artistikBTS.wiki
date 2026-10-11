@@ -1,6 +1,7 @@
 Buatkan sebuah website BTS dan Artistik modern, elegan, dan informatif untuk " Team BTS dan Artistik ", sebuah himpunan kreativitas angkatan Veterna di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
 
-https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true
+https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true\
+https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg 
 
 logo Veterna : https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/logo%20veterna%20(1).png?raw=true
 
@@ -75,12 +76,58 @@ Foto :
 Nama Instagram : @almerm.i.f
 Link Instagram : https://www.instagram.com/almerm.i.f/
 
-3. Struktur Keanggotaan Team Artistik 
+3. Struktur Keanggotaan BTS
 
 Ketua BTS : Arsyad Fajri Risam R.
 Foto : https://github.com/virtueterna28/sarpala/blob/main/gapapa.jpg?raw=true
 Nama Instagram : @arsyadd.f
 Link Instagram : https://www.instagram.com/arsyadd.f/
+
+PJ BTS & Video: Muhammad Dzaki Nafil
+Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05345.jpg?raw=true
+Nama Instagram : @zacknaf_
+Link Instagram : https://www.instagram.com/zacknaf_/
+
+Ketua Video Angkatan: Muhammad Fathur Rabbani
+ Foto : https://github.com/virtueterna28/anggota/blob/main/foto%20sem/IMG-20251011-WA0230%20-%20pathurr.jpg?raw=true
+ Nama Instagram : @pathurrabz
+Link Instagram : https://www.instagram.com/pathurrabz/
+
+Divisi Fotografi : Mohammad Shaffa Revolusi Akbar
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9233.jpg?raw=true
+Nama Instagram : @m.srevolusia
+Link Instagram : https://www.instagram.com/m.srevolusia/
+
+Divisi Fotografi : Nur Habibie Yusuf Ibrahim 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9282.jpg?raw=true
+ Nama Instagram : @habibieeibrahim 
+Link Instagram : https://www.instagram.com/habibieeibrahim/
+
+Divisi Fotografi : Radja Chesta Benisia
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04215.jpg?raw=true
+Nama Instagram : @radjacebe
+Link Instagram : https://www.instagram.com/radjacebe/
+
+Divisi Fotografi : Ghufron Waliyyuddin Saldi
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9235.jpg?raw=true
+Nama Instagram : @ghuf_fong
+Link Instagram : https://www.instagram.com/ghuf_fong/
+
+Divisi Videografi: Arka Asyraf Rasyadan
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9175.jpg?raw=true
+Nama Instagram : arkasyraf
+Link Instagram : https://www.instagram.com/arkasyraf/
+
+Divisi Videografi : M. Denzel Abrisam 
+Foto : https://github.com/virtueterna28/kopastra/blob/main/mentahan%20foto/DSC05336.jpg?raw=true 
+Nama Instagram : @dennnnz._ 
+Link Instagram : https://www.instagram.com/dennnnz._/
+
+Divisi Desain : Abiyyu Dhafran Ansori
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9261.jpg?raw=true
+Nama Instagram : @biyu.dhfrn
+Link Instagram : https://www.instagram.com/biyu.dhfrn/
+
 
 4. Tambahkan media sosial seperti 
  Instagram
@@ -95,4 +142,4 @@ Instagram : https://i.ibb.co.com/SXfnj442/ig.png
 Tiktok : https://i.ibb.co.com/rRsMT240/tiktok.png
  Youtube : https://i.ibb.co.com/tMrZjRZx/yt.png
 
-Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas kopastra (merah #940000) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
+Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas Veterna (Biru Tua) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
