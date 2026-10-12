@@ -1,4 +1,4 @@
-Buatkan sebuah website BTS dan Artistik modern, elegan, dan informatif untuk " Team BTS dan Artistik ", sebuah himpunan kreativitas angkatan Veterna di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
+website BTS dan Artistik modern, elegan, dan informatif untuk " Team BTS dan Artistik ", sebuah himpunan kreativitas angkatan Veterna di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Veterna, buat image slider di bagian home page bagian header dengan image berikut :
 
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/coban%20talun%20veterna.png?raw=true\
 https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg https://i.ibb.co.com/d0YJZB4c/angkatan-1.jpg 
